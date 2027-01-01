@@ -1,0 +1,87 @@
+{
+  "cycle": "2026-12-01",
+  "periodStart": "2026-12-01",
+  "periodEnd": "2026-12-31",
+  "cycleMode": "monthly",
+  "cycleStartDay": 1,
+  "timezone": "Europe/London",
+  "fullUsernames": false,
+  "prizePool": 250,
+  "prizes": [
+    100,
+    60,
+    40,
+    30,
+    20
+  ],
+  "boardSize": 25,
+  "totalWagered": 7685.35,
+  "playerCount": 9,
+  "cacheUpdatedAt": "2027-01-01 03:31:58",
+  "updatedAt": "2027-01-01T03:31:58.782Z",
+  "entries": [
+    {
+      "rank": 1,
+      "masked": "Id****WT",
+      "hash": "9846578cddbc87d8",
+      "wagered": 4453.3,
+      "prize": 100
+    },
+    {
+      "rank": 2,
+      "masked": "am***iv",
+      "hash": "589b53ba25061b3e",
+      "wagered": 1617.89,
+      "prize": 60
+    },
+    {
+      "rank": 3,
+      "masked": "5s****iv",
+      "hash": "1585ba2ffd4d965f",
+      "wagered": 499.23,
+      "prize": 40
+    },
+    {
+      "rank": 4,
+      "masked": "ai**ng",
+      "hash": "b32cd01e87ac844a",
+      "wagered": 489.74,
+      "prize": 30
+    },
+    {
+      "rank": 5,
+      "masked": "De***iv",
+      "hash": "b303d85313ec09a4",
+      "wagered": 296.74,
+      "prize": 20
+    },
+    {
+      "rank": 6,
+      "masked": "AI**IT",
+      "hash": "b7f28c470acf00ab",
+      "wagered": 188.48,
+      "prize": 0
+    },
+    {
+      "rank": 7,
+      "masked": "ai**iv",
+      "hash": "eb04ea285e6d6106",
+      "wagered": 116.48,
+      "prize": 0
+    },
+    {
+      "rank": 8,
+      "masked": "MA***nz",
+      "hash": "01a347aa5640422c",
+      "wagered": 17.36,
+      "prize": 0
+    },
+    {
+      "rank": 9,
+      "masked": "Fi******30",
+      "hash": "15b001a7be7dc791",
+      "wagered": 6.14,
+      "prize": 0
+    }
+  ]
+}
